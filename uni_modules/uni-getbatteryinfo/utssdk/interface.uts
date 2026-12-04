@@ -107,7 +107,7 @@ export interface Uni {
         },
         "alipay": {
           "uniVer": "√",
-          "unixVer": "x"
+          "unixVer": "5.31"
         },
         "baidu": {
           "uniVer": "√",
@@ -174,7 +174,7 @@ export interface Uni {
         },
         "alipay": {
           "uniVer": "√",
-          "unixVer": "x"
+          "unixVer": "5.31"
         },
         "baidu": {
           "uniVer": "√",
